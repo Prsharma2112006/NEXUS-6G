@@ -1,0 +1,15 @@
+# NEXUS 6G - Streamlit configuration.
+# Core theme keys only (supported by every Streamlit version >= 1.40). Fine-grained styling lives in app.py.
+[theme]
+base = "dark"
+primaryColor = "#5B8DEF"
+backgroundColor = "#0B0D10"
+secondaryBackgroundColor = "#12161C"
+textColor = "#E7EAEE"
+font = "sans serif"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
